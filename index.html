@@ -95,7 +95,7 @@ section .sub{color:var(--muted); margin:0 0 26px; max-width:640px}
 .about p{margin:0 0 14px}
 .about-stats{display:grid; gap:14px}
 .about-stats div{background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:16px; display:flex; align-items:center; gap:16px}
-.about-stats b{font-size:30px; color:var(--accent); min-width:92px}
+.about-stats b{font-size:30px; color:var(--accent); min-width:132px; flex-shrink:0; line-height:1.1}
 .about-stats span{font-size:14px; color:var(--muted)}
 
 .exp{display:grid; gap:16px}
@@ -268,8 +268,8 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
       </div>
     </div>
     <div class="hero-dock">
-      <h1 class="role-line" style="font-size:clamp(14px,1.8vw,17px)">Fresh Graduate (S1 Management, 2026) | Commercial &amp; Data Analytics</h1>
-      <p class="sub-line">Open to internships and entry-level roles in commercial analysis, business analysis, and data analytics. 3+ years across telecommunications, banking, and operations, with measurable results at BRI (+15% conversion, +30% leads) and Smartfren.</p>
+      <h1 class="role-line" style="font-size:clamp(14px,1.8vw,17px)">Commercial &amp; Data Analytics | S1 Management Graduate, 2026</h1>
+      <p class="sub-line">Seeking entry-level and internship roles in commercial analysis, business analysis, and data analytics. Three years of hands-on work across telecommunications, banking, and operations.</p>
       <div class="hero-actions">
         <a class="btn primary" href="#projects" data-ga-event="explore_work_click">See My Work</a>
         <a class="btn" href="CV_Dwi_Hadi_Yulvi_Baskoro.pdf" target="_blank" rel="noopener" data-ga-event="download_resume_click">Download Resume</a>
@@ -371,7 +371,7 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
           </div>
         </article>
 
-        <article class="proj-item" data-cat="analytics" data-theme="t-analytics" data-metric="12.18% Turnover Rate" data-badge="Tableau • Random Forest" data-tags="Tableau,Python,scikit-learn">
+        <article class="proj-item" data-cat="analytics" data-theme="t-analytics" data-metric="12.18% Turnover Rate" data-img="Project/gallery-hr-attrition.png" data-badge="Tableau • Random Forest" data-tags="Tableau,Python,scikit-learn">
           <p class="cat">Business Analytics</p>
           <h3>HR Analytics: Employee Attrition</h3>
           <p class="d">Analyzed 1,470 employee records and built a Random Forest classification model with an interactive Tableau dashboard to flag attrition risk.</p>
@@ -389,7 +389,7 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
           </div>
         </article>
 
-        <article class="proj-item" data-cat="analytics" data-theme="t-analytics" data-metric="32.12% Dropout Surfaced" data-badge="Streamlit • Python" data-tags="Streamlit,Python,EDA">
+        <article class="proj-item" data-cat="analytics" data-theme="t-analytics" data-metric="32.12% Dropout Surfaced" data-img="Project/gallery-student-dashboard.png" data-badge="Streamlit • Python" data-tags="Streamlit,Python,EDA">
           <p class="cat">Business Analytics</p>
           <h3>Student Performance Dashboard: Dropout Analysis</h3>
           <p class="d">Interactive Streamlit dashboard analyzing 4,424 student records with an early-warning intervention framework triggered by first-semester grade drops.</p>
@@ -406,7 +406,7 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
           </div>
         </article>
 
-        <article class="proj-item" data-cat="engineering" data-theme="t-engineering" data-metric="867 Clean Records" data-badge="Python ETL • Google Sheets" data-tags="Python,pandas,ETL">
+        <article class="proj-item" data-cat="engineering" data-theme="t-engineering" data-metric="867 Clean Records" data-img="Project/gallery-etl-pipeline.png" data-badge="Python ETL • Google Sheets" data-tags="Python,pandas,ETL">
           <p class="cat">Data Engineering</p>
           <h3>Fashion Product ETL Pipeline</h3>
           <p class="d">Automated web-scraping, cleaning, currency conversion (USD to IDR), and multi-destination loading pipeline built with modular Python and pandas.</p>
@@ -424,7 +424,7 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
           </div>
         </article>
 
-        <article class="proj-item" data-cat="engineering" data-theme="t-ml" data-metric="JuKang ID Capstone" data-badge="Bangkit Academy • TensorFlow" data-tags="TensorFlow,RNN / LSTM,Recommendation">
+        <article class="proj-item" data-cat="engineering" data-theme="t-ml" data-metric="JuKang ID Capstone" data-img="Project/gallery-jukang-id.png" data-badge="Bangkit Academy • TensorFlow" data-tags="TensorFlow,RNN / LSTM,Recommendation">
           <p class="cat">Machine Learning & Capstone</p>
           <h3>JuKang ID: Technician Recommendation App</h3>
           <p class="d">Bangkit Academy capstone (Team C242-PS117): an AI-powered home repair app that matches homeowners with verified technicians, using TensorFlow (RNN and LSTM) and content-based filtering.</p>
@@ -449,9 +449,9 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
       <h2>Where Business Questions Meet Data</h2>
       <div class="about">
         <div>
-          <p>I am a management graduate who turns sales and customer data into decisions commercial teams can act on. At BRI, I segmented hundreds of thousands of customer records with SQL and clustering, contributing to a 15% lift in conversion and 30% more leads. At Smartfren, I tracked regional activations and distributor performance, supporting 12–18% quarterly activation growth.</p>
-          <p>I finished my Bachelor of Management in February 2026 while working full-time, and I back my analysis with Python, Tableau, and cloud training (Bangkit Academy, AWS re/Start).</p>
-          <p>I am looking for Commercial Analyst roles, and I am open to business analysis, data analytics, and management trainee roles.</p>
+          <p>I am a management graduate who turns sales and customer data into decisions commercial teams can act on. At BRI, I segmented customer records with SQL and clustering to sharpen regional campaign targeting. At Smartfren, I tracked regional activations and distributor performance across Malang.</p>
+          <p>I finished my Bachelor of Management in February 2026 while working full-time, and I back my analysis with Python, Tableau, Power BI, and cloud training (Bangkit Academy, AWS re/Start).</p>
+          <p>I am open to internships and full-time entry-level roles in commercial analysis, business analysis, and data analytics, as well as management trainee programs. I plan to work from Depok, West Java.</p>
         </div>
         <div class="about-stats">
           <div><b>3+</b><span>Years in sales, customer, and operational analytics</span></div>
@@ -475,7 +475,7 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
           <h3>Product Manager (Intern)</h3>
           <p class="org">Teman Ambiss | Remote</p>
           <p class="desc">Scoped a 3-module career program from user feedback and data, and coordinated marketing, design, and operations teams.</p>
-          <div class="tags"><span class="tag">Product Management</span><span class="tag">Cross-functional</span><span class="tag">Program Delivery</span></div>
+          <div class="tags"><span class="tag">Product Management</span><span class="tag">Cross-functional</span><span class="tag">Program Delivery</span><span class="tag">Agile/Scrum</span></div>
           <details><summary>View details</summary><ul><li>Ran the Career Boost boot camp for 1,000+ registrants with 100% on-time execution.</li></ul></details>
         </div></div>
 
@@ -484,7 +484,7 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
           <h3>Data Analyst (Intern)</h3>
           <p class="org">Codveda Technologies | Remote</p>
           <p class="desc">Optimized data extraction and built a KPI dashboard for stakeholders.</p>
-          <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Tableau</span><span class="tag">Predictive Models</span></div>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Predictive Models</span></div>
           <details><summary>View details</summary><ul>
             <li>Cut data retrieval time by 20% with optimized SQL and Python.</li>
             <li>Cleaned large datasets and built predictive models with 85% accuracy.</li>
@@ -586,10 +586,10 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
       <h2>My Analyst Toolkit</h2>
       <p class="sub">Each group notes where I used it, so you can check it against the work above.</p>
       <div class="skills">
-        <div class="skillbox"><h3>Data & Tools</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Python (pandas)</span><span class="tag">Advanced Excel</span><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Streamlit</span><span class="tag">Google Sheets API</span></div><p class="fine">Used at BRI and Codveda, and in the attrition, dropout, and ETL projects.</p></div>
+        <div class="skillbox"><h3>Data & Tools</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Python (pandas)</span><span class="tag">Advanced Excel</span><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Streamlit</span><span class="tag">Google Sheets API</span></div><p class="fine">SQL at BRI and Codveda. Tableau and Power BI at Codveda. Python and Streamlit in the attrition, dropout, and ETL projects.</p></div>
         <div class="skillbox"><h3>Analysis Methods</h3><div class="tags"><span class="tag">Exploratory Analysis</span><span class="tag">Segmentation & Clustering</span><span class="tag">Classification</span><span class="tag">Data Validation</span></div><p class="fine">Used at BRI, IDSURVEY, and in the HR attrition project.</p></div>
         <div class="skillbox"><h3>Commercial</h3><div class="tags"><span class="tag">Campaign Analysis</span><span class="tag">Sales & Activation Analysis</span><span class="tag">Distributor Monitoring</span><span class="tag">Market Research</span><span class="tag">Lead Generation</span></div><p class="fine">Used at Smartfren, BRI, and Poplite.</p></div>
-        <div class="skillbox"><h3>Working With Teams</h3><div class="tags"><span class="tag">Stakeholder Communication</span><span class="tag">Cross-functional Coordination</span><span class="tag">Project Management</span><span class="tag">Agile/Scrum</span></div><p class="fine">Used at Teman Ambiss and Novo Club. Top 5 Best Presenter at Bangkit Academy.</p></div>
+        <div class="skillbox"><h3>Working With Teams</h3><div class="tags"><span class="tag">Stakeholder Communication</span><span class="tag">Cross-functional Coordination</span><span class="tag">Project Management</span><span class="tag">Agile/Scrum</span></div><p class="fine">Agile/Scrum at Teman Ambiss. Coordination at Teman Ambiss and Novo Club. Top 5 Best Presenter at Bangkit Academy.</p></div>
       </div>
     </div>
   </section>
@@ -647,8 +647,8 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
         <div class="cert"><div class="strip"></div><div class="in"><span class="date">Aug - Dec 2023</span><h3>SMKDEV Data Analyst Program</h3><p>SMKDEV</p></div></div>
         <div class="cert"><div class="strip"></div><div class="in"><span class="date">2023</span><h3>Google Project Management Professional Certificate</h3><p>Coursera</p></div></div>
         <div class="cert"><div class="strip"></div><div class="in"><span class="date">May 2025</span><h3>Double Gold Medal: English & General Knowledge</h3><p>ENSO Competition & SainsFes</p></div></div>
-        <div class="cert"><div class="strip"></div><div class="in"><span class="date">2025</span><h3>Educativa Scholarship</h3><p>Scholarship awardee</p></div></div>
-        <div class="cert"><div class="strip"></div><div class="in"><span class="date">2024</span><h3>Pegadaian Scholarship</h3><p>Scholarship awardee</p></div></div>
+        <div class="cert"><div class="strip"></div><div class="in"><span class="date">2025</span><h3>Educativa Scholarship</h3><p>Selected as 1 of 229 recipients</p></div></div>
+        <div class="cert"><div class="strip"></div><div class="in"><span class="date">2024</span><h3>Pegadaian Scholarship</h3><p>Selected as 1 of 109 recipients</p></div></div>
       </div>
     </div>
   </section>
@@ -658,7 +658,7 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
     <div class="wrap">
       <p class="eyebrow">Get in Touch</p>
       <h2>Let’s Connect</h2>
-      <p class="sub">Open to Commercial Analyst, business analysis, data analytics, and management trainee roles.</p>
+      <p class="sub">Open to internships and full-time entry-level roles in commercial analysis, business analysis, data analytics, and management trainee programs.</p>
       <div class="contact">
         <div class="info">
           <div><small>Location</small>Depok, West Java, Indonesia</div>
@@ -823,16 +823,19 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
       var tags=(item.getAttribute('data-tags')||'').split(',').filter(Boolean);
       var imgSrc=item.getAttribute('data-img');
 
+      var tagHtml=tags.map(function(t){return '<span>'+t+'</span>';}).join('');
+      var coverHtml=
+        '<div class="slide-cover '+theme+'">'+
+          '<span class="pill">'+badge+'</span>'+
+          '<div><div class="metric">'+metric+'</div><p class="caption">'+item.querySelector('h3').textContent+'</p></div>'+
+          '<div class="mini-tags">'+tagHtml+'</div>'+
+        '</div>';
+      slide.innerHTML=coverHtml;
       if(imgSrc){
-        slide.innerHTML='<img src="'+imgSrc+'" alt="'+item.querySelector('h3').textContent+'">';
-      }else{
-        var tagHtml=tags.map(function(t){return '<span>'+t+'</span>';}).join('');
-        slide.innerHTML=
-          '<div class="slide-cover '+theme+'">'+
-            '<span class="pill">'+badge+'</span>'+
-            '<div><div class="metric">'+metric+'</div><p class="caption">'+item.querySelector('h3').textContent+'</p></div>'+
-            '<div class="mini-tags">'+tagHtml+'</div>'+
-          '</div>';
+        var im=new Image();
+        im.alt=item.querySelector('h3').textContent;
+        im.onload=function(){slide.innerHTML='';slide.appendChild(im);};
+        im.src=imgSrc;
       }
 
       var diff=i-idx;
@@ -849,11 +852,11 @@ footer{background:var(--surface); border-top:1px solid var(--border); padding:36
       }else{
         var tx=diff*175;
         var sc=diff===0?1:(abs===1?0.84:0.7);
-        var op=diff===0?1:(abs===1?0.85:0.5);
+        var op=1;
         slide.style.transform='translateX('+tx+'px) scale('+sc+')';
         slide.style.opacity=String(op);
         slide.style.zIndex=String(10-abs);
-        slide.style.filter=diff===0?'none':'brightness(0.94)';
+        slide.style.filter=diff===0?'none':(abs===1?'brightness(0.9)':'brightness(0.8)');
       }
 
       slide.addEventListener('click',function(){
